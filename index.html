@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Oruro Tech</title>
+</head>
+<body>
+    <header>
+        <h1>
+Torneo Intercolegial "Oruro - Tech"
+        </h1>
+        <p>Demustra tus habilidades en programacion y robotica</p>
+        <nav>
+            <a href="ejercicio2.html">Volver al incio</a>
+        </nav>
+    </header>
+    <main>
+<section>
+    <article>
+        <h2>
+            Formulario Oficial de inscripcion
+        </h2>
+        <p>Leer el <a href="reglamento.pdf" target="_blank">reglamento Oficial</a> antes de llenar tus datos</p>
+        <p>Los campos marcados con <mark>(*)</mark> son obligatorios.</p>
+        <form action="#" method="get">
+            <fieldset>
+                <legend>Datos personales del estudiante</legend>
+                <label for="nombre">Nombre completo (*):</label><br>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej:Cristian Morales" required>
+                <br><br>
+            <label for="correo">Correo Electronico (*):</label><br>
+            <input type="email" id="correo" name="correo" placeholder="alumno@ejemplo.com"required> <br><br>
+            <label for="edad">Edad:</label>
+            <input type="number" name="edad" id="edad" min="12" max="18" placeholder="14">
+            </fieldset>
+            <br>
+<fieldset>
+    <legend>
+Detalles del Equipo y proyecto 
+    </legend>
+    <label for="categotia">Selecciona la categoria de tu robot:</label> <br>
+    <select name="categoria" id="categoria"> 
+    <option value="linea">Seguidor de vida</option>
+    <option value="sumo">Sumo bot</option>
+    <option value="brazo">Brazo robotico</option></select> <br><br>
+ <label>Eres el capitan del equipo?</label><br>
+ <input type="radio" name="capitan" value="Si"  required>Si
+ <input type="radio" name="capitan" value="No">No 
+ <br><br>
+<label>Marca las herramientas que usaras en tu proyecto:</label><br>
+<input type="checkbox" name="herramienta" value="html"> html<br>
+<input type="checkbox" name="herramienta" value="arduino">arduino <br>
+<input type="checkbox" name="herramienta" value="python">python <br><br>
+<label for="motivacion">Describe brevemente tu proyecto (*)</label> <br>
+<textarea name="motivacion" id="motivacion" rows="4" cols="50" placeholder="Mi robot consiste en..." required></textarea>
+</fieldset>
+<br>
+<button type="submit"><strong>Enviar inscripcion</strong></button>
+<button type="reset">Limpiar Datos</button>
+        </form>
+    </article>
+</section>
+    </main>
+    <br>
+    <footer>
+<address>
+    Dudas o consultas en la direccion del colegio. <br>
+    Desarrollado por el cursu 5to A Sistemas Informaticos.
+</address>
+    </footer>
+    
+</body>
+</html>
